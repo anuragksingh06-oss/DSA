@@ -35,7 +35,7 @@ Explanation: The entire string "aabaaab" has exactly 2 unique characters 'a' and
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-10-02T19:28:28.232Z  
+**Submitted:** 2026-10-02T19:22:59.594Z  
 
 ```cpp
 class Solution {
